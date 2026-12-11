@@ -1,1 +1,2 @@
-Hello GitHub!
+Hello Everyone!
+Welcome to git and gitHub.
